@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mindcapsule"
+version = "1.0.0"
+description = "Portable verifiable knowledge capsules for AI agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Aryanmouli Cherupalli" }]
+
+[project.scripts]
+mindcapsule = "mindcapsule.cli:main"
+
+[tool.setuptools]
+packages = ["mindcapsule"]
